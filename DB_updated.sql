@@ -45,7 +45,7 @@ CREATE TABLE `admin_users` (
 
 LOCK TABLES `admin_users` WRITE;
 /*!40000 ALTER TABLE `admin_users` DISABLE KEYS */;
-INSERT INTO `admin_users` VALUES (1,'Yarkan','admin@yarkan.com.br',NULL,'$2y$10$Nqva3BfGiT1/0Xzx3mteG.cnh2f/EDhRxUiQscbVC21BbG8DpR9sG',0,1,NULL,NULL,'2803','280324','280324');
+INSERT INTO `admin_users` VALUES (1,'Yarkan','admin@yarkan.com.br',NULL,'$2y$10$N5ZgAxxL/BMRriWs1pI6ZuNv6jMHePBSrgV9rfHZ9Q.ozhnTIZERq',0,1,NULL,NULL,NULL,NULL,NULL);
 /*!40000 ALTER TABLE `admin_users` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -1520,4 +1520,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-03-15 17:38:46
+-- Dump completed on 2026-03-16 10:04:39
